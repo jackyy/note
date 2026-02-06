@@ -2,3 +2,7 @@ g++ 455A.cpp -o 455A
 .\455A < gg.in > orz.out (windows)
 ./455A < gg.in > orz.out (ubuntu)
 
+
+https://github.com/KerakTelor86/AlgoCopypasta
+https://github.com/kth-competitive-programming/kactl	
+https://github.com/abc864197532/std_abs

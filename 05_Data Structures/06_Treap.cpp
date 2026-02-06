@@ -85,7 +85,7 @@ ptr merge(ptr l, ptr r) {
     else return r->l = merge(l, r->l), pull(r);
 }
 
-// (-inf, i) and [i, inf)
+// (-inf, i) and [i, inf) // dibelah i < dan <= i
 pair<ptr, ptr> spliti(ptr n, int i) {
     if (!n) return {nullptr, nullptr};
     push(n);
